@@ -1,0 +1,31 @@
+TypeMaster — Professional Typing Platform
+==========================================
+
+HOW TO RUN
+----------
+1. Install Node.js 18+ (or Bun 1.1+).
+2. Open a terminal in this folder and run:
+
+       npm install        (or: bun install)
+
+3. Start the development server:
+
+       npm run dev        (or: bun run dev)
+
+4. Open http://localhost:3000 in your browser.
+
+WHAT'S INSIDE
+-------------
+- Next.js 16 + React 19 + Tailwind CSS 4 + shadcn/ui
+- Hash-based routing (Dashboard / Levels / Practice / Progress / Challenges / Settings)
+- 10 progressive levels, 6 practice modes, 6 challenge categories
+- Sound engine with 4 switchable styles (Mechanical / Typewriter / Soft / Digital),
+  spacebar "thock", error cues, celebration fanfares — toggle sound anywhere
+  via the speaker button (typing toolbar, navbar, result page)
+- Printable AND downloadable (PNG) Certificate of Achievement on every result page
+- All progress is stored locally in your browser (LocalStorage) — no accounts, no server
+
+NOTES
+-----
+- node_modules is not included; step 2 above restores it.
+- For a production build: npm run build && npm start
