@@ -5,14 +5,14 @@ import { useAppStore } from '@/lib/store';
 import { useRoute, useScrollTopOnRoute } from '@/lib/router';
 import Navbar from '@/components/typing/Navbar';
 import BottomNav from '@/components/typing/BottomNav';
-import Home from '@/pages/Home';
-import Practice from '@/pages/Practice';
-import Levels from '@/pages/Levels';
-import Challenges from '@/pages/Challenges';
-import ProgressPage from '@/pages/Progress';
-import SettingsPage from '@/pages/Settings';
-import TypingTest from '@/pages/TypingTest';
-import Result from '@/pages/Result';
+import Home from '@/views/Home';
+import Practice from '@/views/Practice';
+import Levels from '@/views/Levels';
+import Challenges from '@/views/Challenges';
+import ProgressPage from '@/views/Progress';
+import SettingsPage from '@/views/Settings';
+import TypingTest from '@/views/TypingTest';
+import Result from '@/views/Result';
 import { Skeleton } from '@/components/ui/skeleton';
 
 /* ------------------------------------------------------------------ */
