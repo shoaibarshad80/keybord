@@ -1,5 +1,7 @@
 # TypeMaster
 
+![Language](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![Platform](https://img.shields.io/badge/platform-Web-24292F?logo=project&logoColor=white) [![Live Demo](https://img.shields.io/badge/Live_Demo-visit-2EA44F?logo=vercel&logoColor=white)](https://keybord-teal.vercel.app) ![Stars](https://img.shields.io/github/stars/shoaibarshad80/keybord?style=social) ![Last%20Commit](https://img.shields.io/github/last-commit/shoaibarshad80/keybord/main?label=last%20commit)
+
 A professional typing platform built with Next.js 16, React 19, Tailwind CSS 4, and shadcn/ui.
 
 All progress is stored locally in your browser (LocalStorage) — no accounts, no server.
@@ -64,3 +66,9 @@ npm run db:push
 - Tailwind CSS 4, shadcn/ui, Radix UI
 - Zustand (state), TanStack Query/Table, Framer Motion
 - Prisma ORM with SQLite
+
+---
+
+⭐ **Found this project useful? Give it a star — it really helps!**
+
+Connect: [GitHub](https://github.com/shoaibarshad80) · [Portfolio](https://shoaibarshad-seven.vercel.app) · [LinkedIn](https://linkedin.com/in/shoaib-arshad-24200339b)
